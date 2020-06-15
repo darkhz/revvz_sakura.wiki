@@ -1,7 +1,7 @@
 For **ROM developers** who wish to use this source,
 
 For a more optimal experience for your ROMs while using a kernel compiled with this source,you'll have to make
-certain changes to your **init.qcom.post-boot.sh**,which may be located in your **/vendor** or **/system** partition.It depends on how your ROM's device tree is implemented.
+certain changes to your **init.qcom.post-boot.sh**,which is located in your **/vendor** partition.
 
 There are two tunables of particular interest in this scenario:
      
@@ -27,7 +27,7 @@ The default values I've selected for my device are:
            sched_util_clamp_min = 250, and 
            sched_rt_default_util_clamp_min = 450.
 
-set in **init.qcom.post-boot.sh** as:
+set in **/vendor/bin/init.qcom.post-boot.sh** as:
            
            sysctl -w sched_util_clamp_min=250
            sysctl -w sched_rt_default_util_clamp_min=450
