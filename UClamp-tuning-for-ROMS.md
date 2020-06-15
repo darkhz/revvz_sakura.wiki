@@ -8,7 +8,7 @@ There are two tunables of particular interest in this scenario:
            sched_util_clamp_min, and
            sched_rt_default_util_clamp_min.
 
-The values you set for these two tunables determine what overall experience (or performance to battery backup ratio) you get out of your device.This kernel source uses UClamp, not SchedTune as with most other Android kernels,so tuning these two values properly is important.
+The values you set for these two tunables determine what overall experience (or performance to battery backup ratio) you get out of your device.The compiled kernel uses UClamp, not SchedTune as with most other Android kernels,so tuning these two values properly is important.
 
 **sched_util_clamp_min:** This tunable controls the minimum amount of utilization of **ANY** task in a system.
 
