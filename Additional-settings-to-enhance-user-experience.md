@@ -8,7 +8,6 @@ Schedutil settings:
 GPU settings:
 =============
          default GPU governor set to simple_ondemand [2], and
-         
          default powerlevel set to 6 [3]
 
 VM settings:
