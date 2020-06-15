@@ -27,7 +27,7 @@ The default values I've selected for my device are:
            sched_util_clamp_min = 250, and 
            sched_rt_default_util_clamp_min = 450.
 
-set in **/vendor/bin/init.qcom.post-boot.sh** as:
+set in **init.qcom.post-boot.sh** as:
            
            sysctl -w sched_util_clamp_min=250
            sysctl -w sched_rt_default_util_clamp_min=450
