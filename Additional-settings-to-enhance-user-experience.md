@@ -18,7 +18,7 @@ VM settings:
 
 Misc settings:
 ==============
-**TCP Congestion algorithm:** westwood+ (since this is very stable and highly performant, after testing)
+**TCP Congestion algorithm:** westwood+ [5]
 
 Footnotes:
 ==========
@@ -29,3 +29,5 @@ Footnotes:
 \[3\]: So that GPU doesn't consume too much power on idle
 
 \[4\]: [681e4d5a45855651fe0158f6f2c924e02449e4c0](https://github.com/tytydraco/kernel_oneplus_sm8150/commit/681e4d5a45855651fe0158f6f2c924e02449e4c0)
+
+\[5\]: Since this algorithm is very stable and highly performant, after testing
