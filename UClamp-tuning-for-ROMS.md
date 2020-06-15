@@ -12,7 +12,7 @@ The values you set for these two tunables determine what overall experience (or 
 
 **sched_util_clamp_min:** This tunable controls the minimum amount of utilization of **ANY** task in a system.
 
-**sched_rt_default_util_clamp_min:** This tunable controls the minimum amount of **RT**(real-time) tasks in the system.It was mainly created for embedded devices,such that RT tasks don't hog most of the CPU, and dron't drain battery as a result. For more information, read https://lwn.net/Articles/818831/, which explains everything about this tunable.
+**sched_rt_default_util_clamp_min:** This tunable controls the minimum amount of **RT**(real-time) tasks in the system.It was mainly created for embedded devices,such that RT tasks don't hog most of the CPU, and dron't drain battery as a result. For more information, read [this article](https://lwn.net/Articles/818831/), which explains everything about this tunable.
 
 Our priority here is to ensure that:
 
