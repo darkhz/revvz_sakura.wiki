@@ -29,8 +29,8 @@ The default values I've selected for my device are:
 
 set in **/vendor/bin/init.qcom.post-boot.sh** as:
            
-           sysctl -w sched_util_clamp_min=250
-           sysctl -w sched_rt_default_util_clamp_min=450
+           sysctl -w sched_util_clamp_min=450
+           sysctl -w sched_rt_default_util_clamp_min=250
 
 These values have been tested and work well on a Redmi 6 Pro (sakura), giving adequate battery life, 
 jitter <= 0.9 and virtually no framedrops.
